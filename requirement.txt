@@ -1,12 +1,5 @@
-
 streamlit
-pandas
-numpy
-scikit-learn
 joblib
-matplotlib
-seaborn
-plotly
-nltk
-textblob
-wordcloud
+scikit-learn
+numpy
+pandas
